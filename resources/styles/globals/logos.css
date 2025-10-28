@@ -1,0 +1,45 @@
+.logo {
+  background-color: #fff;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  .logo-figure {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1;
+    width: 100%;
+    img {
+    }
+  }
+}
+
+.logo::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-end: 0;
+  height: 0.25rem;
+  width: 0%;
+  background-color: var(--wp--preset--color--custom-primary);
+}
+.logo-lg {
+  width: min(50% - 2rem, 13.75rem);
+  padding: 0.75rem;
+  aspect-ratio: 1;
+}
+.logo-sm {
+  padding: 0.5rem;
+  aspect-ratio: 1;
+
+  width: min(50% - 2rem, 6.125rem);
+}
+.logo:hover::after {
+  width: 100%;
+  width: 100% !important;
+}
+
+.logo:hover img {
+  transform: scale(1.1) !important;
+}

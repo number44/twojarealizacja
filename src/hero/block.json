@@ -1,0 +1,76 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "daniel/hero",
+  "version": "0.1.0",
+  "title": "App Hero",
+  "category": "theme",
+  "icon": "hero",
+  "description": "Hero Block.",
+  "example": {},
+  "supports": {
+    "interactivity": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    }
+  },
+  "attributes": {
+    "button_colors": {
+      "type": "array",
+      "default": [
+        {
+          "label": "primary background",
+          "slug": "primary-background",
+          "color": "#EBECE2"
+        }
+      ]
+    },
+    "content": {
+      "type": "object",
+      "default": {
+        "title": "Usługi remontowo, budowlane",
+        "subtitle": "twojarealizacja.pl - Budujemy przyszłość, remontujemy teraźniejszość i odnawiamy historię. Pełna realizacja Twojego projektu: solidnie, terminowo i z dbałością o każdy detal."
+      }
+    },
+    "sortable_images": {
+      "type": "array",
+      "default": []
+    },
+    "sortable_tags": {
+      "type": "array",
+      "default": []
+    },
+    "logo_image": {
+      "type": "object",
+      "default": {
+        "media_id": 0,
+        "text": "",
+        "alt": ""
+      }
+    },
+    "button_primary": {
+      "type": "object",
+      "default": {
+        "url": "/kontakt",
+        "text": "Kontakt",
+        "modal": false
+      }
+    },
+    "button_secondary": {
+      "type": "object",
+      "default": {
+        "url": "#",
+        "text": "Zapytanie",
+        "modal": true
+      }
+    }
+  },
+  "providesContext": {},
+  "textdomain": "base-theme",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.ts"
+}

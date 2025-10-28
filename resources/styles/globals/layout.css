@@ -1,0 +1,13 @@
+.container {
+  margin-inline: auto;
+  width: min(100% - 2rem, 90rem);
+}
+@media screen and (min-width: 62rem) {
+  .container {
+    width: min(100%, 90rem) !important;
+  }
+}
+.wrapper {
+  width: min(100%, 90rem);
+  margin-inline: auto;
+}

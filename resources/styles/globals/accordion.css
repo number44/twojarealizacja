@@ -1,0 +1,57 @@
+.accordion__wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 1;
+  transform: scale(0) translateX(-30px);
+  transition:
+    grid-template-rows 300ms ease,
+    opacity 300ms ease,
+    transform 300ms ease;
+}
+
+.accordion__content {
+  overflow: hidden;
+}
+
+.accordion__wrapper--open {
+  opacity: 1;
+  grid-template-rows: 1fr;
+  transform: translateX(0px) scale(1);
+}
+
+.accordion-horizontal__wrapper {
+  display: grid;
+  grid-template-columns: 0fr;
+}
+
+.accordion-horizontal__wrapper {
+  /* Set up as a grid container */
+  display: grid;
+  /* Key change: Use 0fr to collapse the column initially */
+  grid-template-columns: 0fr;
+  /* Set initial states for transition */
+  opacity: 0; /* Changed from 1 to 0 for a fade-in effect */
+  /* Key change: Use translateX for horizontal movement, scale(0) on x-axis */
+  transform: scaleX(0) translateY(-30px);
+  /* Apply transitions to the properties we want to animate */
+  transition:
+    grid-template-columns 300ms ease,
+    opacity 300ms ease,
+    transform 300ms ease;
+}
+
+.accordion-horizontal__content {
+  /* Set overflow to hidden to hide the content when the column is collapsed */
+  overflow: hidden;
+  /* Ensure content doesn't wrap or mess up the grid flow */
+  white-space: nowrap;
+}
+
+.accordion-horizontal__wrapper--open {
+  /* Final state when open */
+  opacity: 1;
+  /* Key change: Use 1fr to expand the column */
+  grid-template-columns: 1fr;
+  /* Key change: Reset the horizontal transform */
+  transform: translateX(0px) scaleX(1);
+}

@@ -1,0 +1,171 @@
+button {
+  /* Remove default styles */
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Preserve focus outline */
+button:focus {
+  outline: 0.3rem solid rgba(0, 123, 255, 0.25);
+  outline-offset: 0.1rem;
+}
+
+/* Preserve active state */
+button:active {
+  outline: 0.3rem solid rgba(0, 123, 255, 0.25);
+  outline-offset: 0.1rem;
+}
+
+.button {
+  border-radius: 0.25rem;
+  cursor: pointer;
+  background: var(--btn-color);
+  color: white;
+  display: flex;
+  padding: 0.5rem 1.5rem;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  transition: background-color ease-in-out 0.3s;
+  border: 1px solid var(--btn-color-border);
+  position: relative;
+  overflow: hidden;
+}
+
+.button:hover {
+  border: var(--btn-color-border) solid 1px;
+  background: var(--btn-color-hover);
+}
+
+.button svg,
+.button img {
+  height: 1.2rem;
+}
+
+.button--circle {
+  overflow: hidden;
+  width: 2rem !important;
+  height: 2rem !important;
+  aspect-ratio: 1/1;
+  padding: 0.4rem;
+  border-radius: 50rem;
+}
+
+.button--outline {
+  background: white !important;
+  color: var(--btn-color-border);
+  stroke: var(--btn-color-border) !important;
+}
+
+.button--outline svg path {
+  stroke: var(--btn-color-border) !important;
+}
+
+.button--outline:hover {
+  background: var(--btn-color-border) !important;
+  color: white;
+}
+
+.button--outline:hover svg path {
+  stroke: #fff !important;
+}
+
+.button--green {
+  --btn-color: var(--wp--preset--color--custom-success) !important;
+  --btn-hover: var(--wp--preset--color--custom-success) !important;
+  --btn-color-border: var(--wp--preset--color--custom-success);
+}
+
+.button--blue {
+  --btn-color: var(--wp--preset--color--custom-secondary) !important;
+  --btn-hover: var(--wp--preset--color--custom-secondary-1) !important;
+  --btn-color-border: var(--wp--preset--color--custom-secondary) !important;
+}
+
+.button--blue:hover {
+  background: var(--wp--preset--color--custom-secondary-1);
+  --btn-color-border: var(--wp--preset--color--custom-secondary-1) !important;
+}
+
+.button:disabled {
+  color: transparent; /* Hides the button text */
+  cursor: not-allowed;
+}
+
+.button:disabled:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  margin-left: -10px;
+  margin-top: -10px;
+  border: 3px solid #f3f3f3; /* Light grey border */
+  border-top: 3px solid #3498db; /* Blue border for the spinner effect */
+  border-radius: 50%; /* Creates a circle */
+  animation: spin 1s linear infinite; /* Applies the animation */
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.button-more--red {
+  --section-color: var(--wp--preset--color--custom-primary) !important;
+}
+
+.button-more {
+  --section-color: var(--wp--preset--color--custom-secondary);
+  position: relative;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  text-align: center;
+  color: var(--section-color);
+}
+
+.button-more::before {
+  content: "";
+  height: 1px;
+  background: var(--section-color);
+  width: 100%;
+  position: absolute;
+  transform: translateY(-50%);
+  top: 50%;
+  left: 0;
+  z-index: -1;
+}
+
+.button-more-text,
+.button-more .btn-outline {
+  background: white;
+}
+
+@media (min-width: 62rem) {
+  .button-more-text,
+  .button-more .btn-outline {
+    padding-inline: 2.5rem;
+  }
+}
+
+.button-more-text .btn,
+.button-more .btn-outline .btn {
+  z-index: 2;
+  display: flex;
+  gap: 1rem;
+  text-transform: uppercase;
+  line-height: normal;
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"hero/index.css","mappings":";;;AAAA;EACE;AACF,C","sources":["webpack://twentytwentyfive/./src/hero/editor.scss"],"sourcesContent":[".wp-block-daniel-hero {\n  min-height: 20rem;\n}\n"],"names":[],"sourceRoot":""}

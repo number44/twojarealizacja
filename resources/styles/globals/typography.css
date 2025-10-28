@@ -1,0 +1,105 @@
+.uppercase {
+  text-transform: uppercase;
+}
+.capitalize {
+  text-transform: capitalize;
+}
+.lowercase {
+  text-transform: lowercase;
+}
+.italic {
+  font-style: italic;
+}
+
+.text-lead-xl {
+  font-size: clamp(
+    1.5rem,
+    1.0454545454545454rem + 1.8648018648018647vw,
+    2.5rem
+  ) !important;
+}
+.text-center {
+  text-align: center !important;
+}
+.text-left {
+  text-align: left !important;
+}
+.text-right {
+  text-align: right !important;
+}
+.text-lead-lg {
+  font-size: clamp(
+    1.125rem,
+    0.7272727272727273rem + 1.6317016317016315vw,
+    2rem
+  ) !important;
+}
+
+.text-lead-md {
+  font-size: clamp(
+    1rem,
+    0.6590909090909091rem + 1.442961442961443vw,
+    1.75rem
+  ) !important;
+}
+
+.text-lead-sm {
+  font-size: clamp(
+    0.875rem,
+    0.5909090909090909rem + 1.196921196921197vw,
+    1.5rem
+  ) !important;
+}
+
+.text-lead-xs {
+  font-size: clamp(
+    0.75rem,
+    0.5227272727272727rem + 0.9508809508809509vw,
+    1.25rem
+  ) !important;
+}
+
+.text-xxs {
+  font-size: 0.75rem !important;
+}
+.text-xs {
+  font-size: 0.875rem !important;
+}
+.text-sm {
+  font-size: clamp(0.8rem, 2vw, 1rem) !important;
+}
+.text-md {
+  font-size: clamp(0.9rem, 2.5vw, 1.25rem) !important;
+}
+.text-lg {
+  font-size: clamp(1rem, 3vw, 1.5rem) !important;
+}
+.text-xl {
+  font-size: clamp(1.1rem, 3.5vw, 1.75rem) !important;
+}
+.text-xxl {
+  font-size: clamp(1.25rem, 4vw, 2rem) !important;
+}
+
+.fw-400 {
+  font-weight: 400;
+}
+.fw-500 {
+  font-weight: 500;
+}
+.fw-900 {
+  font-weight: 900;
+}
+
+.text-white {
+  color: white !important;
+}
+.text-black {
+  color: var(--wp--preset--color--custom-contrast) !important;
+}
+.text-primary {
+  color: var(--wp--preset--color--custom-primary) !important;
+}
+.text-secondary {
+  color: var(--wp--preset--color--custom-secondary) !important;
+}

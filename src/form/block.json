@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "daniel/form",
+  "version": "0.1.0",
+  "title": "App Form",
+  "category": "theme",
+  "icon": "form",
+  "description": "Form Block.",
+  "example": {},
+  "supports": {
+    "interactivity": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    }
+  },
+  "attributes": {
+    "shortcode": {
+      "type": "string",
+      "default": ""
+    },
+    "colors": {
+      "type": "object",
+      "default": {
+        "accent": "#fff",
+        "background": "#fff",
+        "link": "#000",
+        "link_hover": "#555"
+      }
+    },
+    "sidebar_links": {
+      "type": "array",
+      "default": []
+    },
+    "logo": {
+      "type": "object",
+      "default": {
+        "media_id": 0,
+        "alt": "",
+        "title": ""
+      }
+    }
+  },
+  "providesContext": {},
+  "textdomain": "base-theme",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.ts"
+}

@@ -1,0 +1,21 @@
+.lines {
+  --lines: 2;
+  display: -webkit-box !important;
+  -webkit-line-clamp: var(--lines);
+  line-clamp: var(--lines);
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis !important;
+  overflow: hidden;
+}
+.lines-1 {
+  --lines: 1 !important;
+}
+.lines-2 {
+  --lines: 2 !important;
+}
+.lines-3 {
+  --lines: 3 !important;
+}
+.lines-4 {
+  --lines: 4 !important;
+}

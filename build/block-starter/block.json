@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "block-starter/block-starter",
+  "version": "0.1.0",
+  "title": "Theme BLOCK_STARTER",
+  "category": "theme",
+  "icon": "layout",
+  "description": "Theme SHORT_DESCRIPTION",
+  "example": {},
+  "supports": {
+    "interactivity": true
+  },
+  "attributes": {
+    "identifier": {
+      "type": "string",
+      "default": "block-starter"
+    },
+    "colors": {
+      "type": "object",
+      "default": {
+        "accent": "#bb0b00",
+        "background": "#fff"
+      }
+    }
+  },
+  "textdomain": "lesio-theme",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.js"
+}

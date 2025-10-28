@@ -1,0 +1,1 @@
+{"version":3,"file":"modal/style-index.css","mappings":";;;AAAA;EACE;EACA;AACF,C","sources":["webpack://twentytwentyfive/./src/modal/style.scss"],"sourcesContent":[".wp-block-daniel-form {\n  background-color: aquamarine;\n  min-height: 200px;\n}\n"],"names":[],"sourceRoot":""}

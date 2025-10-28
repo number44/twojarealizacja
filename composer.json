@@ -1,0 +1,20 @@
+{
+  "name": "daniel/twojarealizacja",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "Src\\": "src/",
+      "App\\": "app/"
+    },
+    "files": [
+      "app/Helpers/helpers.php"
+    ]
+  },
+  "authors": [
+    {
+      "name": "number44",
+      "email": "daniel.lesiewicz.dev@gmail.com"
+    }
+  ],
+  "require": {}
+}

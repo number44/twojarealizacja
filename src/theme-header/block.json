@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "theme-header/theme-header",
+  "version": "0.1.0",
+  "title": "Theme BLOCK_HEADER",
+  "category": "theme",
+  "icon": "layout",
+  "description": "Theme SHORT_FOOTER",
+  "example": {},
+  "supports": {
+    "interactivity": true,
+    "position": {
+      "sticky": true
+    }
+  },
+  "attributes": {
+    "colors": {
+      "type": "object",
+      "default": {
+        "accent": "#fff",
+        "background": "#0071aa"
+      }
+    },
+    "searchPage": {
+      "type": "string",
+      "default": "szukaj"
+    },
+    "links": {
+      "type": "array",
+      "default": []
+    },
+    "logo": {
+      "type": "object",
+      "default": {
+        "media_id": 0,
+        "alt": ""
+      }
+    }
+  },
+  "textdomain": "lesio-theme",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.ts"
+}

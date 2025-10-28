@@ -1,0 +1,641 @@
+.test {
+  border: #0193dc 1px solid;
+}
+::selection {
+  /* ... */
+  background-color: #639b68;
+  color: #fff;
+}
+// VARIABLES
+.wp-block-daniel-layout {
+  background-color: #fff;
+  background-image: repeating-linear-gradient(
+      to right,
+      transparent 0 50px,
+      #ebece2 50px 51px
+    ),
+    repeating-linear-gradient(to bottom, transparent 0 50px, #ebece2 50px 51px);
+}
+.wp-block-daniel-layout {
+  .text-grey {
+    color: #7e7d7a;
+  }
+
+  // --wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+  // --wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+  // --wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+  // --wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);
+  // --wp--preset--shadow--crisp: inset 0px 0px 1px 0px #b0b0b0, inset 6px 6px 9px 0 rgba(0, 0, 0, 0.2), 6px 6px 9px rgba(0, 0, 0, 0.2), 6px 6px 9px rgba(0, 0, 0, 0.2), 6px 6px 9px rgba(0, 0, 0, 0.2);
+
+  --sticky-top: 0;
+  --progress-background-color: #ebece2 !important;
+  --progress-bar-color: #639b68 !important;
+  --progress-accent-color: #0193dc !important;
+  --navbar-background-color: #fff !important;
+  --navbar-links-color: #383738 !important;
+  --navbar-accent-color: #0193dc !important;
+  --navbar-height: 4rem;
+  --btn-color: #639b68 !important;
+  --btn-color-border: #639b68 !important;
+  --btn-color-hover: #e8b651 !important;
+}
+
+@media (min-width: 600px) {
+  .wp-block-daniel-layout {
+    --sticky-top: var(--wp-admin--admin-bar--height, 0) !important;
+  }
+}
+
+// Layout
+.wp-block-daniel-layout {
+  container-type: inline-size;
+  background-color: var(--background);
+  min-height: 100dvb;
+  display: grid;
+}
+
+.wp-block-daniel-layout {
+  .app-layout {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "header header"
+      "main main"
+      "footer footer";
+  }
+  .header {
+    min-height: var(--navbar-height);
+    position: fixed;
+    top: var(--sticky-top);
+    width: 100%;
+    z-index: 10000000;
+    transition: transform ease-in-out 0.3s;
+    // top: var(--sticky-top);
+    grid-area: header;
+  }
+  .aside {
+    z-index: 100000000;
+  }
+
+  .main {
+    grid-area: main;
+  }
+  .footer {
+    grid-area: footer;
+  }
+}
+
+@container (max-width: 62em) {
+  .wp-block-daniel-layout {
+    .header {
+      top: var(--sticky-top) !important;
+      box-shadow: var(--wp--preset--shadow--natural);
+    }
+    .socials {
+      align-items: center !important;
+      a,
+      button {
+        height: 2.5rem;
+        img {
+        }
+      }
+    }
+  }
+}
+@container (min-width: 62em) {
+  .wp-block-daniel-layout .app-layout .header .container {
+    grid-template-areas: "a b c";
+  }
+  .wp-block-daniel-layout {
+    .header {
+      // bottom: none !important;
+      top: var(--sticky-top) !important;
+    }
+  }
+}
+
+// Header
+.wp-block-daniel-layout .socials {
+  left: 25%;
+  z-index: 1000000;
+  padding-block: 0.5rem;
+  padding-inline: 0.5rem;
+  gap: 0.5rem;
+  a {
+    background-color: #0193dc;
+    border-radius: 0.2rem;
+    aspect-ratio: 1;
+  }
+  a:nth-child(2) {
+    background-color: #e8b651;
+  }
+  a:nth-child(3) {
+    background-color: #e14a40;
+  }
+  button {
+    padding-inline: 0;
+    aspect-ratio: 1;
+    img {
+      transform: scale(1.3);
+    }
+  }
+  img {
+    transition: transform ease-in-out 0.3s;
+  }
+  a:hover img {
+    transform: scale(1.1) rotate(15deg);
+  }
+}
+.wp-block-daniel-layout .header {
+  .container {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: 1fr;
+    grid-template-areas: "a b c";
+  }
+  .navigation-cta-button {
+    font-weight: 600;
+    border: none;
+    img {
+      transform: scale(1.3);
+    }
+  }
+  .brand {
+    margin-inline: 1rem;
+    grid-area: a;
+    height: 100%;
+    display: grid;
+    transition: transform ease-in-out 0.3s;
+    img {
+      display: block;
+      height: 100%;
+      width: 100%;
+      object-fit: contain;
+    }
+  }
+  .brand:hover {
+    transform: scale(1.1);
+  }
+
+  .navigation {
+    padding-inline: 1.5rem;
+    grid-area: b;
+    a {
+      font-weight: 400 !important;
+      color: #639b68;
+
+      position: relative;
+      min-width: 5rem;
+      transition: color 0.3s ease-in-out;
+    }
+    a.active {
+      color: var(--navbar-accent-color, #0193dc);
+    }
+    a:after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      transform: translateX(-50%);
+      left: 50%;
+      border-radius: 0.5rem;
+      width: 0%;
+      transition: width 0.3s ease-in-out;
+      height: 0.2rem;
+      background-color: var(--navbar-accent-color, #0193dc);
+    }
+    a:hover {
+      color: var(--navbar-accent-color, #0193dc);
+    }
+    li:hover a:after {
+      width: 100%;
+    }
+  }
+}
+
+:not(.main) {
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  li {
+    display: grid;
+  }
+  a {
+    display: grid;
+    place-content: center;
+    text-decoration: none;
+  }
+}
+
+// Header Scroll animation
+@container (min-width: 62em) {
+  .wp-block-daniel-layout .header {
+    transform: translateY(0%);
+    box-shadow: 0 0 0 #fff;
+
+    transition:
+      background-color ease-in-out 0.3s,
+      box-shadow 0.3s ease-in-out;
+    background-color: transparent;
+    .brand {
+      filter: brightness(0) invert(1);
+      transition: filter 1s ease-in-out;
+    }
+  }
+}
+
+.wp-block-daniel-layout .header.scrolled {
+  transform: translateY(0);
+  box-shadow: var(--wp--preset--shadow--natural) !important;
+  background-color: #fff;
+  .brand {
+    filter: none;
+  }
+  .navigation a {
+    color: var(--navbar-links-color, #383738);
+  }
+}
+
+// Scroll Progress
+
+.wp-block-daniel-layout .scroll-indicator {
+  background-color: var(----progress-background-color, #ebece2);
+  position: fixed;
+  inset-block-start: var(--sticky-top);
+  inset-inline: 0;
+  height: 0.2rem;
+  width: 100%;
+  z-index: 100000;
+  display: grid;
+  .progress {
+    background-color: var(--progress-bar-color, #e14a40);
+  }
+}
+
+//  Helper
+.wp-block-daniel-layout {
+  .scroll-counter {
+    position: fixed;
+    left: 5rem;
+    bottom: 5rem;
+    display: grid;
+    place-content: center;
+    width: 5rem;
+    height: 5rem;
+    background-color: var(--progress_background);
+  }
+}
+
+// Modal
+.wp-block-daniel-layout {
+  /* ... other styles ... */
+
+  /* 1. Base Modal Container Styles */
+  .daniel-modal-container {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Initial state: Fully transparent */
+    opacity: 0;
+
+    /* Initially hidden via pointer-events (prevents clicks) */
+    pointer-events: none;
+
+    /* Set up transition for smooth fade */
+    transition:
+      opacity 0.3s ease-in-out,
+      visibility 0.3s ease-in-out;
+  }
+
+  /* 2. Modal Container OPEN state */
+  .daniel-modal-container.is-open {
+    /* Final state: Fully visible */
+    opacity: 1;
+
+    /* Allow clicks when open */
+    pointer-events: auto;
+  }
+
+  /* 3. Modal Content OPEN state */
+  .daniel-modal-container.is-open .daniel-modal-content {
+    /* Final state: Normal position */
+    transform: translateY(0);
+    /* Final state: Fully visible */
+    opacity: 1;
+  }
+
+  .close-modal-button {
+    width: 2.5rem;
+    height: 2.5rem;
+    aspect-ratio: 1;
+    display: grid;
+  }
+  /* 4. Modal Content Styles (for subtle slide-up effect) */
+  .daniel-modal-content {
+    background: white;
+    padding: 20px;
+    border: solid 2px #639b68;
+
+    border-radius: 2px;
+    box-shadow: var(--wp--preset--shadow--natural); /* Slightly nicer shadow */
+    z-index: 10001;
+    max-width: 90%;
+    max-height: 90%;
+    overflow: auto;
+
+    /* Initial state: Slide down slightly */
+    transform: translateY(20px);
+
+    /* Set up transition for smooth slide and fade */
+    transition:
+      transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+      opacity 0.3s ease-in-out;
+
+    /* Ensure content also starts hidden with its parent */
+    opacity: 0;
+  }
+
+  /* 5. Overlay is simple, just fade it */
+  .daniel-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: hsla(66, 21%, 91%, 0.637);
+    /* Fade transition */
+    transition: opacity 0.3s ease-in-out;
+  }
+}
+/* Note: The overlay opacity will naturally fade with the container's opacity.
+   If you want independent control, you'd set the overlay's initial opacity to 0 
+   and its open opacity to 1, while keeping the background-color solid black 
+   instead of rgba. But inheriting the container's opacity is cleaner here.
+*/
+// Animated shapes
+
+/* 1. Base Container Styling */
+
+.wp-block-daniel-layout .reform {
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    border-radius: 0.1rem;
+    padding: 1rem;
+    font-family: poppins;
+    border: solid 1px #639b68;
+  }
+  textarea {
+    resize: vertical;
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .underline {
+    text-decoration: underline !important;
+  }
+  .hf-message {
+    padding: 1.5rem;
+    border: #639b68 solid 2px;
+    color: #639b68;
+    background-color: #fff;
+    border-radius: 0.25rem;
+  }
+  .hf-message-success {
+  }
+}
+
+// Mobile Navigation
+
+.wp-block-daniel-layout {
+  .open-menu-button {
+    border: solid 2px #639b68;
+    background-color: #fff;
+    display: grid;
+    place-content: center;
+  }
+  .aside {
+    position: fixed;
+    inset: 0;
+    transform: translateX(100%);
+    background-color: #fff;
+    display: grid;
+    transition:
+      transform ease-in-out 0.3s,
+      opacity ease-in-out 0.3s;
+    padding-block: 2.5rem;
+    display: flex;
+    opacity: 0;
+    flex-direction: column;
+  }
+  .show-mobile {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+  .button--circle {
+    padding: 2rem;
+    img {
+      transform: scale(1.5);
+    }
+  }
+  .mobile-link-list {
+    border: #ebece2 1px solid;
+  }
+  .mobile-link {
+    border-block-end: #ebece2 1px solid;
+    padding: 1rem;
+  }
+  .mobile-link:last-child {
+    border-block-end: none;
+  }
+  .logo-mobile {
+    margin-inline: auto;
+    margin-block: 1.5rem;
+    img {
+      max-width: 15rem !important;
+      display: block;
+    }
+  }
+}
+
+// Footer
+.wp-block-daniel-layout .footer {
+  box-sizing: border-box;
+  background-color: #ebece2;
+  min-height: 15rem;
+  color: #383738;
+  .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .logo-footer {
+    overflow: hidden;
+  }
+  .logo-footer img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    max-width: 15rem;
+    object-fit: contain;
+  }
+}
+
+// Shapes
+.wp-block-daniel-layout {
+  width: 100%;
+  // height: 100vh; /* Full viewport height for visibility */
+
+  // overflow: hidden; /* Crucial to hide squares that move off-screen */
+  position: relative; /* Essential for positioning the squares absolutely within it */
+  z-index: 1; /* Ensures the content is above the squares */
+
+  /* Content layer styling (optional but useful) */
+
+  /* 2. Squares Container Setup */
+  .shapes {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Remove list bullets */
+    z-index: 0; /* Ensures squares are in the background */
+  }
+
+  /* 3. Individual Square Styling */
+  .shapes li {
+    position: absolute;
+    display: block;
+    width: 20px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+    bottom: -100px; /* Start position: below the visible area */
+    animation: animate 25s linear infinite; /* Apply the animation */
+    background-color: var(--accent);
+  }
+
+  /* 4. Assigning unique properties for different effects */
+  .shapes li:nth-child(1) {
+    left: 25%;
+    width: 80px;
+    height: 80px;
+    animation-delay: 0s;
+    animation-duration: 15s;
+    background-color: #e8b651;
+  }
+  .shapes li:nth-child(2) {
+    left: 10%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 2s;
+    animation-duration: 10s;
+    background-color: #e8b651;
+    background-color: #e8b651;
+  }
+  .shapes li:nth-child(3) {
+    left: 70%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 4s;
+    animation-duration: 20s;
+    background-color: #54ad2c;
+  }
+  .shapes li:nth-child(4) {
+    left: 40%;
+    width: 60px;
+    height: 60px;
+    animation-delay: 0s;
+    animation-duration: 12s;
+    background-color: #639b68;
+  }
+  .shapes li:nth-child(5) {
+    left: 65%;
+    width: 20px;
+    height: 20px;
+    animation-delay: 0s;
+    animation-duration: 15s;
+    background-color: #724933;
+  }
+  .shapes li:nth-child(6) {
+    left: 75%;
+    width: 110px;
+    height: 110px;
+    animation-delay: 3s;
+    animation-duration: 18s;
+    background-color: #e14a40;
+  }
+  .shapes li:nth-child(7) {
+    left: 35%;
+    width: 150px;
+    height: 150px;
+    animation-delay: 7s;
+    animation-duration: 20s;
+    background-color: #e8b651;
+  }
+  .shapes li:nth-child(8) {
+    left: 50%;
+    width: 25px;
+    height: 25px;
+    animation-delay: 15s;
+    animation-duration: 25s;
+    background-color: #e8b651;
+  }
+  .shapes li:nth-child(9) {
+    left: 20%;
+    width: 15px;
+    height: 15px;
+    animation-delay: 2s;
+    animation-duration: 12s;
+    background-color: #ebece2;
+  }
+  .shapes li:nth-child(10) {
+    left: 85%;
+    width: 150px;
+    height: 150px;
+    animation-delay: 11s;
+    animation-duration: 30s;
+    background-color: #e8b651;
+  }
+
+  /* 5. Keyframes for the Animation */
+  @keyframes animate {
+    0% {
+      transform: translateY(0) rotate(0deg) scaleY(1);
+      opacity: 1;
+      border-radius: 0;
+    }
+    100% {
+      transform: translateY(-1000px) rotate(720deg) scaleY(1.5); /* Moves up 1000px */
+      opacity: 0; /* Fades out */
+    }
+  }
+}
+@container (max-width: 62em) {
+  .wp-block-daniel-layout .footer {
+    .grid-place-start {
+      gap: 0.5rem;
+      place-items: start;
+    }
+    .grid {
+      grid-template-columns: 1fr !important;
+      text-align: center !important;
+    }
+    .small-flex-center {
+      justify-content: center !important;
+    }
+  }
+}

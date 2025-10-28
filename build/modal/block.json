@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "daniel/layout",
+  "version": "0.1.0",
+  "title": "App Layout",
+  "category": "theme",
+  "icon": "layout",
+  "description": "Layout Block.",
+  "example": {},
+  "supports": {
+    "interactivity": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    }
+  },
+  "attributes": {
+    "colors": {
+      "type": "object",
+      "default": {
+        "accent": "#fff",
+        "background": "#fff",
+        "navbar_background": "#fff",
+        "navbar_links": "#4c4c4c"
+      }
+    },
+    "sidebar_links": {
+      "type": "array",
+      "default": []
+    },
+    "logo": {
+      "type": "object",
+      "default": {
+        "media_id": 0,
+        "alt": "",
+        "title": ""
+      }
+    }
+  },
+  "providesContext": {},
+  "textdomain": "base-theme",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.js"
+}

@@ -1,0 +1,1 @@
+import{store as t}from"@wordpress/interactivity";const{state:s}=t("block-starter",{state:{},actions:{},callbacks:{}});

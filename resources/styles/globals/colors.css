@@ -1,0 +1,31 @@
+.primary {
+  color: var(--wp--preset--color--custom-primary) !important;
+}
+.secondary {
+  color: var(--wp--preset--color--custom-secondary) !important;
+}
+.white {
+  color: white !important;
+}
+.grey {
+  color: grey !important;
+}
+.contrast {
+  color: var(--wp--preset--color--custom-contrast) !important;
+}
+
+.bg-primary {
+  background-color: var(--wp--preset--color--custom-primary) !important;
+}
+.bg-secondary {
+  background-color: var(--wp--preset--color--custom-secondary) !important;
+}
+.bg-white {
+  background-color: white !important;
+}
+.bg-grey {
+  background-color: grey !important;
+}
+.bg-contrast {
+  background-color: var(--wp--preset--color--custom-contrast) !important;
+}

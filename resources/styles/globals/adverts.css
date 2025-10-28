@@ -1,0 +1,78 @@
+.advert {
+  overflow: hidden;
+  position: relative;
+  display: grid;
+  & > * {
+    grid-area: 1 / 1;
+  }
+  .advert-tag {
+    z-index: 3;
+    align-self: start;
+    place-self: start;
+    padding-block: 0.25rem;
+    padding-inline: 0.5rem;
+    background-color: var(--wp--preset--color--custom-primary);
+    color: var(--wp--preset--color--custom-background);
+  }
+  .advert-content {
+    z-index: 1;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  .advert-figure {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--wp--preset--color--custom-background-1);
+  }
+  .advert-figure::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--wp--preset--color--custom-contrast);
+    background: linear-gradient(0deg, rgba(26, 26, 26, 1) 0%, rgba(26, 26, 26, 0.39) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+  }
+  .advert-figure img {
+  }
+  .advert-content {
+    padding-inline: 1.5rem;
+    padding-block: 1.5rem;
+  }
+}
+.advert:hover {
+  .advert-figure::after {
+    opacity: 0.23;
+  }
+  .advert-figure img {
+    transform: scale(1.1);
+  }
+  .advert-content {
+  }
+  //   .advert-content::after {
+  //     width: 100%;
+  //   }
+}
+.advert-sm {
+  max-width: 20rem;
+  .advert-figure {
+    aspect-ratio: 32/13;
+  }
+  .advert-content {
+    padding-block: 0.5rem;
+  }
+}
+.advert-md {
+  .advert-figure {
+    aspect-ratio: 460/300;
+  }
+}
+.advert-lg {
+  width: min(100% - 2rem, 60rem);
+  aspect-ratio: 950/200;
+  margin-inline: auto;
+  margin-block: 1.5rem;
+}

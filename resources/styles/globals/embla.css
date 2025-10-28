@@ -1,0 +1,51 @@
+// .embla {
+//   overflow: hidden;
+// }
+// .embla__container {
+//   display: flex;
+// }
+// .embla__slide {
+//   flex: 0 0 100%;
+//   min-width: 0;
+// }
+// .embla__viewport {
+//   overflow: hidden;
+// }
+
+// .embla__buttons {
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   margin-block: 1.5rem;
+//   gap: 1.5rem;
+// }
+// .embla__button--prev {
+//   transform: rotate(180deg);
+// }
+// .embla__button {
+//   display: grid;
+//   place-content: center;
+//   background-color: var(--wp--preset--color--custom-primary);
+//   border-radius: 50%;
+//   width: 1.5rem;
+//   height: 1.5rem;
+//   img {
+//     width: 1.2rem;
+//     height: 1.2rem;
+//   }
+// }
+// .embla__dots {
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   gap: 0.5rem;
+// }
+// .embla__dot {
+//   border: solid 1px var(--wp--preset--color--custom-primary);
+//   width: 0.5rem;
+//   height: 0.5rem;
+//   border-radius: 50%;
+// }
+// .embla__dot--selected {
+//   background-color: var(--wp--preset--color--custom-primary);
+// }

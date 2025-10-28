@@ -1,0 +1,12 @@
+.wp-block-theme-header-theme-header {
+}
+.wp-block-theme-header-theme-header {
+  display: flex;
+  flex-direction: column;
+  & > * {
+    flex: 1;
+  }
+  a {
+    color: white;
+  }
+}

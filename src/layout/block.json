@@ -1,0 +1,143 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "daniel/layout",
+  "version": "0.1.0",
+  "title": "App Layout",
+  "category": "theme",
+  "icon": "layout",
+  "description": "Layout Block.",
+  "example": {},
+  "supports": {
+    "interactivity": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    }
+  },
+  "attributes": {
+    "scrollable_navigation": {
+      "type": "boolean",
+      "default": false
+    },
+    "progress_colors": {
+      "type": "array",
+      "default": [
+        {
+          "label": "Progress Background",
+          "slug": "progress-background",
+          "color": "#EBECE2"
+        },
+        {
+          "label": "Progress Bar",
+          "slug": "progress-bar",
+          "color": "#639B68"
+        },
+        {
+          "label": "Accent",
+          "slug": "progress-accent",
+          "color": "#0193DC"
+        }
+      ]
+    },
+    "global_colors": {
+      "type": "array",
+      "default": [
+        {
+          "label": "Background",
+          "slug": "background",
+          "color": "#fff"
+        },
+        {
+          "label": "Links",
+          "slug": "navbar-links",
+          "color": "#383738"
+        },
+        {
+          "label": "Accent",
+          "slug": "navbar-accent",
+          "color": "#0193DC"
+        }
+      ]
+    },
+    "navbar_colors": {
+      "type": "array",
+      "default": [
+        {
+          "label": "Navbar Background",
+          "slug": "navbar-background",
+          "color": "#fff"
+        },
+        {
+          "label": "Navbar Links",
+          "slug": "navbar-links",
+          "color": "#383738"
+        },
+        {
+          "label": "Accent",
+          "slug": "navbar-accent",
+          "color": "#0193DC"
+        }
+      ]
+    },
+    "mobile_navbar_colors": {
+      "type": "array",
+      "default": [
+        {
+          "label": "Mobile Navbar Background",
+          "slug": "mobile-navbar-background",
+          "color": "#fff"
+        },
+        {
+          "label": "Mobile Navbar Links",
+          "slug": "mobile-navbar-links",
+          "color": "#383738"
+        },
+        {
+          "label": "Mobile  Accent",
+          "slug": "mobile-navbar-accent",
+          "color": "#0193DC"
+        }
+      ]
+    },
+    "mobile_navbar_links": {
+      "type": "array",
+      "default": []
+    },
+    "desktop_navbar_links": {
+      "type": "array",
+      "default": []
+    },
+    "footer_navbar_links": {
+      "type": "array",
+      "default": []
+    },
+
+    "phone": {
+      "type": "object",
+      "default": {
+        "tel": "780683083",
+        "prefix": "+48"
+      }
+    },
+    "modal_shortcode": {
+      "type": "string",
+      "default": ""
+    },
+
+    "socials": {
+      "type": "object",
+      "default": {
+        "facebook": "twojarealizacja",
+        "instagram": "twojarealizacja"
+      }
+    }
+  },
+  "providesContext": {},
+  "textdomain": "base-theme",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScriptModule": "file:./view.ts"
+}

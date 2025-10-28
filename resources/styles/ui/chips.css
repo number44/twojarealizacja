@@ -1,0 +1,39 @@
+@use "../colors";
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  align-items: center;
+}
+.chip {
+  --chip-color: #d9d9d9;
+  cursor: pointer;
+  display: inline-flex;
+  padding: 0.625rem 1rem;
+  align-items: flex-start;
+  gap: 0.75rem;
+  border-radius: 3.75rem;
+  border: 1px solid #d9d9d9;
+  background: #fff;
+}
+.chip__red {
+  --chip-color: var(--wp--preset--color--custom-primary) !important;
+}
+.chip:hover,
+.chip:focus {
+  border: 1px solid #008acf;
+  color: #008acf;
+}
+.active {
+  background: #008acf;
+  color: white !important;
+}
+.active:hover,
+.active:focus {
+  color: white !important;
+}
+.chip-blue {
+  border: 1px solid #008acf !important;
+  color: #008acf !important;
+  font-weight: 400;
+}

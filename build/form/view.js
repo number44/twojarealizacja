@@ -1,0 +1,1 @@
+import{store as o}from"@wordpress/interactivity";const s={state:{},actions:{handleScroll:()=>{l.scrollPosition=window.scrollY}},callbacks:{isNavScrolled:()=>l.scrollPosition>50}},{state:l,actions:t,callbacks:a}=o("daniel",s);

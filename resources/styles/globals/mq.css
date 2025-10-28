@@ -1,0 +1,21 @@
+@media (max-width: 62em) {
+  .hide-on-small {
+    display: none !important;
+  }
+}
+@media (min-width: 62em) {
+  .hide-on-large {
+    display: none !important;
+  }
+}
+
+@media (max-width: 80em) {
+  .hide-on-medium {
+    display: none !important;
+  }
+}
+@media (min-width: 80em) {
+  .hide-on-xlarge {
+    display: none !important;
+  }
+}
